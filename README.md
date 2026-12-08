@@ -103,7 +103,7 @@ Actualmente incluye:
 ip-explorer/
 ├── docs/
 │   ├── auditoria-accesibilidad.md
-│   ├── casos_de _prueba.md
+│   ├── casos_de_prueba.md
 │   ├── decisiones_formulario.md
 │   ├── galeria_decisiones.md
 │   ├── informe-errores.md
@@ -156,7 +156,6 @@ ip-explorer/
 │
 ├── index.html
 ├── README.md
-└── video12.mp4
 
 
 ## 7. Documentación y evidencias
@@ -170,3 +169,19 @@ La carpeta `evidencias/` contiene capturas de pantalla del desarrollo, pruebas d
 La subcarpeta `evidencias/ia/` recoge capturas y documentación del uso de herramientas de inteligencia artificial durante el desarrollo.
 
 El vídeo de presentación se encuentra en `evidencias/pitch.mp4`.
+
+## 8. Publicación web
+
+El proyecto está publicado mediante **GitHub Pages**, utilizando la rama `main` y la carpeta raíz del repositorio.
+
+**Web pública:** [IP Explorer](https://margarciaprimo.github.io/projecte-lmsgi-web/)
+
+**Repositorio:** [Projecte LMSGI Web](https://github.com/margarciaprimo/projecte-lmsgi-web)
+
+## 9. Consideraciones técnicas del formulario
+
+GitHub Pages es un servicio de alojamiento estático que permite publicar archivos HTML, CSS, JavaScript e imágenes, pero no ejecuta código de servidor como PHP ni dispone de un backend propio.
+
+Por este motivo, el formulario se ha adaptado temporalmente cambiando el método de envío de `POST` a `GET`, para evitar errores al publicarlo en GitHub Pages.
+
+En un entorno con servidor y backend, el procesamiento de los datos del formulario podría realizarse mediante una petición `POST`.
