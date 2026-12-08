@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ficha técnica de ejemplo de una dirección IPv4 privada, con su máscara, prefijo y datos de red.">
+    <meta property="og:title" content="Detalle de una dirección IPv4 | IP Explorer">
+    <meta property="og:description" content="Consulta las características de ejemplo de una dirección IPv4 privada.">
+    <meta property="og:type" content="website">
+    <title>Detalle de una dirección IPv4 | IP Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F7F5EF] text-slate-700 font-sans min-h-screen">
+
+    <header class="max-w-5xl mx-auto px-6 pt-10 pb-8">
+        <h1 class="text-4xl font-bold tracking-tight text-[#294B3A]">
+            IP Explorer
+        </h1>
+        <p class="mt-3 text-slate-600">
+            Detalle de una dirección IPv4
+        </p>
+    </header>
+
+    <nav class="bg-white border-b border-slate-200 p-4"
+         aria-label="Navegación principal">
+        <div class="max-w-5xl mx-auto flex flex-wrap gap-5">
+            <a href="../index.html" class="hover:text-[#315B40]">Inicio</a>
+            <a href="tipos-ip.html" class="hover:text-[#315B40]">Tipos de IP</a>
+            <a href="detalle-ip.html" class="text-[#315B40] font-semibold"
+               aria-current="page">Detalle de IP</a>
+            <a href="rangos-ip.html" class="hover:text-[#315B40]">Rangos IP</a>
+            <a href="mascaras.html" class="hover:text-[#315B40]">Máscaras y prefijos</a>
+            <a href="subredes.html" class="hover:text-[#315B40]">Subredes</a>
+            <a href="calculadora-ip.html" class="hover:text-[#315B40]">Calculadora IPv4</a>
+            <a href="guia.html" class="hover:text-[#315B40]">Guía de uso</a>
+            <a href="preguntas-frecuentes.html" class="hover:text-[#315B40]">Preguntas frecuentes</a>
+            <a href="acerca-de.html" class="hover:text-[#315B40]">Acerca del proyecto</a>
+            <a href="formulario.html" class="hover:text-[#315B40]">Formulario</a>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 md:p-8 shadow-sm mb-8">
+            <h2 class="text-2xl font-semibold text-[#294B3A] mb-3">
+                Ficha técnica de una dirección IPv4
+            </h2>
+            <p class="text-slate-600 leading-7">
+                Este ejemplo muestra los datos principales de una dirección IPv4 privada.
+                Los valores corresponden a la red de ejemplo 192.168.1.0/24.
+            </p>
+        </section>
+
+        <section class="mb-8 bg-white border border-[#E5E6DE] rounded-2xl p-6 md:p-8 shadow-sm"
+                 aria-labelledby="datos-ip">
+
+            <h3 id="datos-ip" class="text-xl font-semibold text-[#294B3A] mb-5">
+                Datos de la dirección
+            </h3>
+
+            <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4">
+                    <dt class="font-semibold text-[#294B3A]">Dirección IPv4</dt>
+                    <dd>192.168.1.10</dd>
+                </div>
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4">
+                    <dt class="font-semibold text-[#294B3A]">Tipo de dirección</dt>
+                    <dd>Privada</dd>
+                </div>
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4">
+                    <dt class="font-semibold text-[#294B3A]">Máscara de red</dt>
+                    <dd>255.255.255.0</dd>
+                </div>
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4">
+                    <dt class="font-semibold text-[#294B3A]">Prefijo CIDR</dt>
+                    <dd>/24</dd>
+                </div>
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4">
+                    <dt class="font-semibold text-[#294B3A]">Dirección de red</dt>
+                    <dd>192.168.1.0</dd>
+                </div>
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4">
+                    <dt class="font-semibold text-[#294B3A]">Dirección de broadcast</dt>
+                    <dd>192.168.1.255</dd>
+                </div>
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4">
+                    <dt class="font-semibold text-[#294B3A]">Primer host utilizable</dt>
+                    <dd>192.168.1.1</dd>
+                </div>
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4">
+                    <dt class="font-semibold text-[#294B3A]">Último host utilizable</dt>
+                    <dd>192.168.1.254</dd>
+                </div>
+
+                <div class="bg-[#F7F5EF] rounded-xl p-4 sm:col-span-2">
+                    <dt class="font-semibold text-[#294B3A]">Hosts utilizables</dt>
+                    <dd>254</dd>
+                </div>
+
+            </dl>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 md:p-8 shadow-sm mb-8"
+                 aria-labelledby="explicacion">
+            <h3 id="explicacion" class="text-xl font-semibold text-[#294B3A] mb-3">
+                ¿Cómo interpretar estos datos?
+            </h3>
+
+            <p class="text-slate-600 leading-7 mb-3">
+                La dirección 192.168.1.10 pertenece a la subred 192.168.1.0/24,
+                dentro del rango privado 192.168.0.0/16.
+            </p>
+
+            <p class="text-slate-600 leading-7">
+                El prefijo /24 indica que los primeros 24 bits identifican
+                la red. En este ejemplo hay 256 direcciones en total y
+                254 direcciones de host utilizables en la subred convencional.
+            </p>
+        </section>
+
+        <section>
+            <a href="tipos-ip.html"
+               class="inline-block bg-[#315B40] text-white rounded-full px-5 py-3 font-medium hover:bg-[#294B3A] transition">
+                Consultar los tipos de direcciones IPv4
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#294B3A] text-white p-6 text-center mt-10">
+        <p>IP Explorer · Proyecto educativo de ASIR</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería visual sobre redes IPv4, subredes y direccionamiento IP del proyecto IP Explorer.">
+    <title>Galería | IP Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white p-6">
+        <div class="max-w-5xl mx-auto">
+            <h1 class="text-3xl font-bold">IP Explorer</h1>
+            <p class="mt-2 text-slate-300">Galería de redes y direccionamiento IPv4</p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto p-6">
+
+        <section class="bg-white rounded-lg shadow-sm p-6">
+            <h2 class="text-2xl font-bold mb-3">Galería de imágenes</h2>
+
+            <p class="mb-6">
+                En esta galería se muestran diferentes elementos relacionados
+                con las redes informáticas, las direcciones IPv4 y la división
+                de redes en subredes.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <figure>
+                    <img
+                        src="images/red-informatica-768.png"
+                        srcset="
+                            images/red-informatica-480.png 480w,
+                            images/red-informatica-768.png 768w,
+                            images/red-informatica-1920.png 1920w
+                        "
+                        sizes="(max-width: 640px) 100vw, 50vw"
+                        alt="Esquema de una red informática con dispositivos conectados mediante un router y un switch."
+                        class="w-full rounded-lg"
+                    >
+                    <figcaption class="mt-2 text-sm text-slate-600">
+                        Esquema general de una red informática.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="images/direccion-ipv4-768.png"
+                        srcset="
+                            images/direccion-ipv4-480.png 480w,
+                            images/direccion-ipv4-768.png 768w,
+                            images/direccion-ipv4-1920.png 1920w
+                        "
+                        sizes="(max-width: 640px) 100vw, 50vw"
+                        alt="Representación visual de una dirección IPv4 dividida en cuatro octetos."
+                        class="w-full rounded-lg"
+                    >
+                    <figcaption class="mt-2 text-sm text-slate-600">
+                        Representación de una dirección IPv4.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="images/subnetting-768.png"
+                        srcset="
+                            images/subnetting-480.png 480w,
+                            images/subnetting-768.png 768w,
+                            images/subnetting-1920.png 1920w
+                        "
+                        sizes="(max-width: 640px) 100vw, 50vw"
+                        alt="Esquema de división de una red IPv4 en varias subredes."
+                        class="w-full rounded-lg"
+                    >
+                    <figcaption class="mt-2 text-sm text-slate-600">
+                        División de una red IPv4 en subredes.
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center text-sm text-slate-500 p-6">
+        IP Explorer · Proyecto ASIX
+    </footer>
+
+</body>
+</html>

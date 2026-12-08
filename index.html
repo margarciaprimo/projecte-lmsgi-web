@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora direcciones IPv4 y aprende sobre sus tipos, rangos, máscaras, subredes y características de red.">
+    <meta property="og:title" content="IP Explorer">
+    <meta property="og:description" content="Herramienta educativa para explorar direcciones IPv4 y conceptos de redes.">
+    <meta property="og:type" content="website">
+    <title>IP Explorer | Explorador de direcciones IPv4</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F7F5EF] text-slate-700 font-sans min-h-screen">
+
+    <header class="max-w-5xl mx-auto px-6 pt-10 pb-8">
+        <h1 class="text-4xl font-bold tracking-tight text-[#294B3A]">
+            IP Explorer
+        </h1>
+        <p class="mt-3 text-slate-600">
+            Herramienta para explorar direcciones IPv4.
+        </p>
+    </header>
+
+    
+<nav class="bg-white border-b border-slate-200 p-4" aria-label="Navegación principal">
+    <div class="max-w-5xl mx-auto flex flex-wrap gap-5">
+        <a href="index.html" class="text-blue-600 font-semibold" aria-current="page">Inicio</a>
+        <a href="pages/tipos-ip.html" class="hover:text-blue-600">Tipos de IP</a>
+        <a href="pages/detalle-ip.html" class="hover:text-blue-600">Detalle de IP</a>
+        <a href="pages/rangos-ip.html" class="hover:text-blue-600">Rangos IP</a>
+        <a href="pages/mascaras.html" class="hover:text-blue-600">Máscaras y prefijos</a>
+        <a href="pages/subredes.html" class="hover:text-blue-600">Subredes</a>
+        <a href="pages/calculadora-ip.html" class="hover:text-blue-600">Calculadora IPv4</a>
+        <a href="pages/guia.html" class="hover:text-blue-600">Guía de uso</a>
+        <a href="pages/preguntas-frecuentes.html" class="hover:text-blue-600">Preguntas frecuentes</a>
+        <a href="pages/acerca-de.html" class="hover:text-blue-600">Acerca del proyecto</a>
+        <a href="pages/formulario.html" class="hover:text-blue-600">Formulario</a>
+    </div>
+</nav>
+
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 md:p-8 shadow-sm">
+            <h2 class="text-2xl font-semibold text-[#294B3A] mb-4">
+                ¿Qué es IP Explorer?
+            </h2>
+
+            <p class="text-slate-600 leading-7">
+                IP Explorer es una herramienta web que permite consultar información
+                sobre una dirección IPv4 y conocer mejor algunos conceptos relacionados
+                con las redes.
+            </p>
+
+            <figure class="mt-6">
+                <img
+                    src="images/infografia.png"
+                    alt="Infografía de la dirección IPv4 192.168.1.10 dividida en cuatro octetos de ocho bits."
+                    class="w-full max-w-2xl mx-auto rounded-2xl"
+                >
+                <figcaption class="text-sm text-slate-500 text-center mt-3">
+                    Una dirección IPv4 está formada por cuatro octetos de 8 bits.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="mt-8">
+            <h2 class="text-2xl font-semibold text-[#294B3A] mb-5">
+                Explora IP Explorer
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <article class="bg-[#E8EEE5] rounded-2xl p-6">
+                    <h3 class="text-xl font-semibold text-[#294B3A] mb-3">
+                        Tipos de IPv4
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Descubre las diferencias entre las direcciones privadas,
+                        públicas y otras categorías.
+                    </p>
+                    <a href="pages/tipos-ip.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#315B40] hover:bg-[#DDE9DF] transition">
+                        Explorar tipos
+                    </a>
+                </article>
+
+                <article class="bg-[#E9E8F5] rounded-2xl p-6">
+                    <h3 class="text-xl font-semibold text-[#4D4A7D] mb-3">
+                        Analizar una dirección
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Aprende qué información podemos obtener de una dirección
+                        IPv4 y su máscara de red.
+                    </p>
+                    <a href="pages/detalle-ip.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#4D4A7D] hover:bg-[#DCD9F0] transition">
+                        Ver un ejemplo
+                    </a>
+                </article>
+
+                <article class="bg-[#E8EEE5] rounded-2xl p-6">
+                    <h3 class="text-xl font-semibold text-[#294B3A] mb-3">
+                        Máscaras y prefijos
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Conoce la relación entre las máscaras de red y los prefijos CIDR.
+                    </p>
+                    <a href="pages/mascaras.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#315B40] hover:bg-[#DDE9DF] transition">
+                        Consultar máscaras
+                    </a>
+                </article>
+
+                <article class="bg-[#E9E8F5] rounded-2xl p-6">
+                    <h3 class="text-xl font-semibold text-[#4D4A7D] mb-3">
+                        Subredes IPv4
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Aprende cómo se divide una red y consulta ejemplos de subredes.
+                    </p>
+                    <a href="pages/subredes.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#4D4A7D] hover:bg-[#DCD9F0] transition">
+                        Explorar subredes
+                    </a>
+                </article>
+
+                <article class="bg-[#E8EEE5] rounded-2xl p-6">
+                    <h3 class="text-xl font-semibold text-[#294B3A] mb-3">
+                        Rangos privados IPv4
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Consulta los principales rangos privados, sus máscaras y sus usos.
+                    </p>
+                    <a href="pages/rangos-ip.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#315B40] hover:bg-[#DDE9DF] transition">
+                        Ver rangos
+                    </a>
+                </article>
+
+                <article class="bg-[#E9E8F5] rounded-2xl p-6">
+                    <h3 class="text-xl font-semibold text-[#4D4A7D] mb-3">
+                        Calculadora IPv4
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Introduce una dirección IP y un prefijo para calcular
+                        los datos principales de su red.
+                    </p>
+                    <a href="pages/calculadora-ip.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#4D4A7D] hover:bg-[#DCD9F0] transition">
+                        Abrir calculadora
+                    </a>
+                </article>
+
+                <article class="bg-[#E8EEE5] rounded-2xl p-6">
+                    <h3 class="text-xl font-semibold text-[#294B3A] mb-3">
+                        Guía de uso
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Sigue las instrucciones para navegar por la web y utilizar
+                        la calculadora IPv4.
+                    </p>
+                    <a href="pages/guia.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#315B40] hover:bg-[#DDE9DF] transition">
+                        Consultar guía
+                    </a>
+                </article>
+
+                <article class="bg-[#E9E8F5] rounded-2xl p-6">
+                    <h3 class="text-xl font-semibold text-[#4D4A7D] mb-3">
+                        Preguntas frecuentes
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Encuentra respuestas a las dudas habituales sobre IPv4 y redes.
+                    </p>
+                    <a href="pages/preguntas-frecuentes.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#4D4A7D] hover:bg-[#DCD9F0] transition">
+                        Ver preguntas
+                    </a>
+                </article>
+
+                <article class="bg-[#E8EEE5] rounded-2xl p-6 md:col-span-2">
+                    <h3 class="text-xl font-semibold text-[#294B3A] mb-3">
+                        Acerca del proyecto
+                    </h3>
+                    <p class="text-slate-600 leading-7 mb-4">
+                        Conoce los objetivos, las tecnologías utilizadas y el desarrollo
+                        de IP Explorer.
+                    </p>
+                    <a href="pages/acerca-de.html"
+                       class="inline-block bg-white rounded-full px-5 py-2 text-sm font-medium text-[#315B40] hover:bg-[#DDE9DF] transition">
+                        Conocer el proyecto
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-10 bg-[#294B3A] px-6 py-5 text-center text-white">
+        <p>IP Explorer · Proyecto educativo de ASIR</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de subredes IPv4 | IP Explorer</title>
+    <meta name="description" content="Tabla de ejemplo de división de una red IPv4 en cuatro subredes.">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-slate-900 text-white p-6">
+        <div class="max-w-5xl mx-auto">
+            <h1 class="text-3xl font-bold">IP Explorer</h1>
+            <p class="mt-2 text-slate-300">Tabla de división de una red IPv4 en subredes</p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto p-6">
+
+        <section class="bg-white rounded-lg shadow-sm p-6">
+            <h2 class="text-2xl font-bold mb-3">División de 192.168.1.0/24 en cuatro subredes</h2>
+
+            <p class="mb-5">
+                La siguiente tabla muestra cómo se divide una red IPv4
+                con prefijo /24 en cuatro subredes más pequeñas con prefijo /26.
+                Cada subred dispone de 64 direcciones, de las cuales 62
+                son utilizables para dispositivos.
+            </p>
+
+            <div class="overflow-x-auto">
+                <table class="w-full border-collapse text-left">
+                    <caption class="text-left font-semibold mb-3">
+                        Tabla 1. División de la red 192.168.1.0/24 en cuatro subredes /26
+                    </caption>
+
+                    <thead class="bg-slate-100">
+                        <tr>
+                            <th scope="col" class="border border-slate-300 p-3">Subred</th>
+                            <th scope="col" class="border border-slate-300 p-3">Dirección de red</th>
+                            <th scope="col" class="border border-slate-300 p-3">Primer host</th>
+                            <th scope="col" class="border border-slate-300 p-3">Último host</th>
+                            <th scope="col" class="border border-slate-300 p-3">Broadcast</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr class="hover:bg-slate-50">
+                            <th scope="row" class="border border-slate-300 p-3">Subred 1</th>
+                            <td class="border border-slate-300 p-3">192.168.1.0</td>
+                            <td class="border border-slate-300 p-3">192.168.1.1</td>
+                            <td class="border border-slate-300 p-3">192.168.1.62</td>
+                            <td class="border border-slate-300 p-3">192.168.1.63</td>
+                        </tr>
+
+                        <tr class="hover:bg-slate-50">
+                            <th scope="row" class="border border-slate-300 p-3">Subred 2</th>
+                            <td class="border border-slate-300 p-3">192.168.1.64</td>
+                            <td class="border border-slate-300 p-3">192.168.1.65</td>
+                            <td class="border border-slate-300 p-3">192.168.1.126</td>
+                            <td class="border border-slate-300 p-3">192.168.1.127</td>
+                        </tr>
+
+                        <tr class="hover:bg-slate-50">
+                            <th scope="row" class="border border-slate-300 p-3">Subred 3</th>
+                            <td class="border border-slate-300 p-3">192.168.1.128</td>
+                            <td class="border border-slate-300 p-3">192.168.1.129</td>
+                            <td class="border border-slate-300 p-3">192.168.1.190</td>
+                            <td class="border border-slate-300 p-3">192.168.1.191</td>
+                        </tr>
+
+                        <tr class="hover:bg-slate-50">
+                            <th scope="row" class="border border-slate-300 p-3">Subred 4</th>
+                            <td class="border border-slate-300 p-3">192.168.1.192</td>
+                            <td class="border border-slate-300 p-3">192.168.1.193</td>
+                            <td class="border border-slate-300 p-3">192.168.1.254</td>
+                            <td class="border border-slate-300 p-3">192.168.1.255</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center text-sm text-slate-500 p-6">
+        IP Explorer · Proyecto ASIX
+    </footer>
+
+</body>
+</html>

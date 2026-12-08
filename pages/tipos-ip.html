@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce las diferencias entre las direcciones IPv4 privadas, públicas y loopback con ejemplos.">
+    <meta property="og:title" content="Tipos de IPv4 | IP Explorer">
+    <meta property="og:description" content="Aprende a distinguir las direcciones IPv4 privadas, públicas y loopback.">
+    <meta property="og:type" content="website">
+    <title>Tipos de IPv4 | IP Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F7F5EF] text-slate-700 font-sans min-h-screen">
+
+    <header class="max-w-5xl mx-auto px-6 pt-10 pb-8">
+        <h1 class="text-4xl font-bold tracking-tight text-[#294B3A]">
+            IP Explorer
+        </h1>
+        <p class="mt-3 text-slate-600">
+            Tipos de direcciones IPv4
+        </p>
+    </header>
+
+    <nav class="bg-white border-b border-slate-200 p-4"
+         aria-label="Navegación principal">
+        <div class="max-w-5xl mx-auto flex flex-wrap gap-5">
+            <a href="../index.html" class="hover:text-[#315B40]">Inicio</a>
+            <a href="tipos-ip.html" class="text-[#315B40] font-semibold"
+               aria-current="page">Tipos de IP</a>
+            <a href="detalle-ip.html" class="hover:text-[#315B40]">Detalle de IP</a>
+            <a href="rangos-ip.html" class="hover:text-[#315B40]">Rangos IP</a>
+            <a href="mascaras.html" class="hover:text-[#315B40]">Máscaras y prefijos</a>
+            <a href="subredes.html" class="hover:text-[#315B40]">Subredes</a>
+            <a href="calculadora-ip.html" class="hover:text-[#315B40]">Calculadora IPv4</a>
+            <a href="guia.html" class="hover:text-[#315B40]">Guía de uso</a>
+            <a href="preguntas-frecuentes.html" class="hover:text-[#315B40]">Preguntas frecuentes</a>
+            <a href="acerca-de.html" class="hover:text-[#315B40]">Acerca del proyecto</a>
+            <a href="formulario.html" class="hover:text-[#315B40]">Formulario</a>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 md:p-8 shadow-sm mb-8">
+            <h2 class="text-2xl font-semibold text-[#294B3A] mb-3">
+                Tipos de direcciones IPv4
+            </h2>
+            <p class="text-slate-600 leading-7">
+                Las direcciones IPv4 tienen diferentes usos según el rango al que pertenecen.
+                Estas son tres categorías importantes.
+            </p>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+            <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 shadow-sm"
+                     aria-labelledby="privadas">
+                <h3 id="privadas" class="text-xl font-semibold text-[#294B3A] mb-3">
+                    Direcciones privadas
+                </h3>
+                <p class="text-slate-600 leading-7">
+                    Se utilizan dentro de redes privadas, como las redes domésticas
+                    o las redes internas de una empresa. No se enrutan directamente
+                    por Internet público.
+                </p>
+                <p class="mt-3 font-medium text-[#315B40]">
+                    Ejemplo: 192.168.1.10
+                </p>
+            </section>
+
+            <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 shadow-sm"
+                     aria-labelledby="publicas">
+                <h3 id="publicas" class="text-xl font-semibold text-[#294B3A] mb-3">
+                    Direcciones públicas
+                </h3>
+                <p class="text-slate-600 leading-7">
+                    Son direcciones globalmente enrutables que pueden utilizarse
+                    para la comunicación a través de Internet, siempre que la red
+                    y el dispositivo tengan la configuración necesaria.
+                </p>
+            </section>
+
+            <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 shadow-sm"
+                     aria-labelledby="loopback">
+                <h3 id="loopback" class="text-xl font-semibold text-[#294B3A] mb-3">
+                    Dirección loopback
+                </h3>
+                <p class="text-slate-600 leading-7">
+                    Permite que un dispositivo se comunique consigo mismo para
+                    realizar pruebas locales. Una dirección conocida de este rango
+                    es 127.0.0.1.
+                </p>
+            </section>
+
+        </div>
+
+        <section class="mt-8">
+            <a href="rangos-ip.html"
+               class="inline-block bg-[#315B40] text-white rounded-full px-5 py-3 font-medium hover:bg-[#294B3A] transition">
+                Consultar la tabla de rangos privados IPv4
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#294B3A] text-white p-6 text-center mt-10">
+        <p>IP Explorer · Proyecto educativo de ASIR</p>
+    </footer>
+
+</body>
+</html>

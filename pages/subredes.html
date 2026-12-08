@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende qué son las subredes IPv4, cómo se dividen las redes y cuáles son sus ventajas.">
+    <meta property="og:title" content="Subredes IPv4 | IP Explorer">
+    <meta property="og:description" content="Descubre cómo funcionan las subredes y cómo permiten organizar una red informática.">
+    <meta property="og:type" content="website">
+    <title>Subredes IPv4 | IP Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F7F5EF] text-slate-700 font-sans min-h-screen">
+
+    <header class="max-w-5xl mx-auto px-6 pt-10 pb-8">
+        <h1 class="text-4xl font-bold tracking-tight text-[#294B3A]">
+            IP Explorer
+        </h1>
+        <p class="mt-3 text-slate-600">
+            Aprende cómo funcionan las subredes IPv4
+        </p>
+    </header>
+
+    <nav class="bg-white border-b border-slate-200 p-4"
+         aria-label="Navegación principal">
+        <div class="max-w-5xl mx-auto flex flex-wrap gap-5">
+            <a href="../index.html" class="hover:text-[#315B40]">Inicio</a>
+            <a href="tipos-ip.html" class="hover:text-[#315B40]">Tipos de IP</a>
+            <a href="detalle-ip.html" class="hover:text-[#315B40]">Detalle de IP</a>
+            <a href="rangos-ip.html" class="hover:text-[#315B40]">Rangos IP</a>
+            <a href="mascaras.html" class="hover:text-[#315B40]">Máscaras y prefijos</a>
+            <a href="subredes.html" class="text-[#315B40] font-semibold"
+               aria-current="page">Subredes</a>
+            <a href="calculadora-ip.html" class="hover:text-[#315B40]">Calculadora IPv4</a>
+            <a href="guia.html" class="hover:text-[#315B40]">Guía de uso</a>
+            <a href="preguntas-frecuentes.html" class="hover:text-[#315B40]">Preguntas frecuentes</a>
+            <a href="acerca-de.html" class="hover:text-[#315B40]">Acerca del proyecto</a>
+            <a href="formulario.html" class="hover:text-[#315B40]">Formulario</a>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-2xl font-bold text-[#294B3A] mb-4">
+                ¿Qué es una subred?
+            </h2>
+            <p class="leading-relaxed">
+                Una subred es una división lógica de una red IP más grande.
+                Permite organizar los dispositivos en diferentes grupos,
+                facilitando la administración y la comunicación dentro de una red informática.
+            </p>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-2xl font-bold text-[#294B3A] mb-4">
+                ¿Para qué sirven las subredes?
+            </h2>
+            <p class="mb-4 leading-relaxed">
+                La división de una red en subredes permite mejorar su organización,
+                separar departamentos y controlar mejor el tráfico de datos.
+            </p>
+
+            <ul class="list-disc pl-6 space-y-2">
+                <li>Organizar los dispositivos por departamentos o zonas.</li>
+                <li>Reducir el tráfico de difusión dentro de cada red.</li>
+                <li>Mejorar la administración de las direcciones IP.</li>
+                <li>Facilitar la aplicación de medidas de seguridad.</li>
+            </ul>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-2xl font-bold text-[#294B3A] mb-4">
+                Ejemplo de división en subredes
+            </h2>
+            <p class="leading-relaxed mb-4">
+                Una red privada 192.168.1.0/24 puede dividirse en cuatro subredes
+                más pequeñas utilizando el prefijo /26.
+            </p>
+
+            <div class="overflow-x-auto">
+                <table class="w-full border-collapse">
+                    <caption class="text-left font-medium text-[#315B40] mb-3">
+                        Ejemplo de división de una red /24 en cuatro subredes /26
+                    </caption>
+                    <thead class="bg-[#294B3A] text-white">
+                        <tr>
+                            <th scope="col" class="border border-[#E5E6DE] p-3 text-left">Subred</th>
+                            <th scope="col" class="border border-[#E5E6DE] p-3 text-left">Dirección de red</th>
+                            <th scope="col" class="border border-[#E5E6DE] p-3 text-left">Broadcast</th>
+                            <th scope="col" class="border border-[#E5E6DE] p-3 text-left">Hosts utilizables</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="bg-[#F7F5EF]">
+                            <td class="border border-[#E5E6DE] p-3">1</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.0</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.63</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.1 – 192.168.1.62</td>
+                        </tr>
+                        <tr class="bg-white">
+                            <td class="border border-[#E5E6DE] p-3">2</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.64</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.127</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.65 – 192.168.1.126</td>
+                        </tr>
+                        <tr class="bg-[#F7F5EF]">
+                            <td class="border border-[#E5E6DE] p-3">3</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.128</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.191</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.129 – 192.168.1.190</td>
+                        </tr>
+                        <tr class="bg-white">
+                            <td class="border border-[#E5E6DE] p-3">4</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.192</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.255</td>
+                            <td class="border border-[#E5E6DE] p-3">192.168.1.193 – 192.168.1.254</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-2xl font-bold text-[#294B3A] mb-4">
+                Relación entre subredes y máscaras
+            </h2>
+            <p class="leading-relaxed">
+                Para crear subredes se utilizan máscaras de red y prefijos CIDR.
+                Al aumentar el número del prefijo, se reservan más bits para identificar
+                la red y quedan menos bits disponibles para los dispositivos.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#294B3A] text-white p-6 text-center mt-10">
+        <p>IP Explorer · Proyecto educativo de ASIR</p>
+    </footer>
+
+</body>
+</html>

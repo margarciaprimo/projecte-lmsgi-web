@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de datos personales</title>
+</head>
+
+<body>
+
+    <h1>Datos personales</h1>
+
+    <form action="#" method="post">
+
+        <div>
+            <label for="email">Email:</label>
+            <input
+                type="text"
+                id="email"
+                name="email"
+                placeholder="usuario@ejemplo.com"
+                required
+            >
+        </div>
+
+        <div>
+            <label for="telefono">Teléfono:</label>
+            <input
+                type="text"
+                id="telefono"
+                name="telefono"
+                placeholder="+34 666 777 888"
+                required
+            >
+        </div>
+
+        <div>
+            <label for="fecha">Fecha de nacimiento:</label>
+            <input
+                type="date"
+                id="fecha"
+                name="fecha"
+                required
+            >
+        </div>
+
+        <div>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </div>
+
+    </form>
+
+</body>
+</html>

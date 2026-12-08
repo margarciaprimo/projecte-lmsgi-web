@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resuelve tus dudas sobre direcciones IPv4, máscaras de red, prefijos CIDR y subredes.">
+    <meta property="og:title" content="Preguntas frecuentes | IP Explorer">
+    <meta property="og:description" content="Preguntas y respuestas sobre direccionamiento IPv4 y redes informáticas.">
+    <meta property="og:type" content="website">
+    <title>Preguntas frecuentes | IP Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F7F5EF] text-slate-700 font-sans min-h-screen">
+
+    <header class="max-w-5xl mx-auto px-6 pt-10 pb-8">
+        <h1 class="text-4xl font-bold tracking-tight text-[#294B3A]">
+            IP Explorer
+        </h1>
+        <p class="mt-3 text-slate-600">
+            Preguntas frecuentes sobre IPv4
+        </p>
+    </header>
+
+    <nav class="bg-white border-b border-slate-200 p-4"
+         aria-label="Navegación principal">
+        <div class="max-w-5xl mx-auto flex flex-wrap gap-5">
+            <a href="../index.html" class="hover:text-[#315B40]">Inicio</a>
+            <a href="tipos-ip.html" class="hover:text-[#315B40]">Tipos de IP</a>
+            <a href="detalle-ip.html" class="hover:text-[#315B40]">Detalle de IP</a>
+            <a href="rangos-ip.html" class="hover:text-[#315B40]">Rangos IP</a>
+            <a href="mascaras.html" class="hover:text-[#315B40]">Máscaras y prefijos</a>
+            <a href="subredes.html" class="hover:text-[#315B40]">Subredes</a>
+            <a href="calculadora-ip.html" class="hover:text-[#315B40]">Calculadora IPv4</a>
+            <a href="guia.html" class="hover:text-[#315B40]">Guía de uso</a>
+            <a href="preguntas-frecuentes.html" class="text-[#315B40] font-semibold"
+               aria-current="page">Preguntas frecuentes</a>
+            <a href="acerca-de.html" class="hover:text-[#315B40]">Acerca del proyecto</a>
+            <a href="formulario.html" class="hover:text-[#315B40]">Formulario</a>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-2xl font-bold text-[#294B3A] mb-3">
+                Preguntas frecuentes
+            </h2>
+            <p class="leading-relaxed">
+                En esta sección encontrarás respuestas a algunas de las dudas
+                más habituales sobre el direccionamiento IPv4 y las redes.
+            </p>
+        </section>
+
+        <section class="space-y-6">
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">1. ¿Qué es una dirección IPv4?</h3>
+                <p class="leading-relaxed">
+                    Es una dirección numérica que identifica un dispositivo dentro de una red.
+                    Está formada por 32 bits, que normalmente se representan mediante cuatro
+                    números separados por puntos.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">2. ¿Cuántos números tiene una dirección IPv4?</h3>
+                <p class="leading-relaxed">
+                    Tiene cuatro bloques llamados octetos. Cada uno puede tomar un valor
+                    entre 0 y 255.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">3. ¿Qué diferencia hay entre una IP pública y una privada?</h3>
+                <p class="leading-relaxed">
+                    Una IP pública permite identificar una conexión en Internet, mientras que
+                    una IP privada se utiliza para identificar dispositivos dentro de una red local.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">4. ¿Qué es una máscara de red?</h3>
+                <p class="leading-relaxed">
+                    Es un valor que permite distinguir la parte de la dirección IP que identifica
+                    la red y la parte que identifica los dispositivos.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">5. ¿Qué significa el prefijo /24?</h3>
+                <p class="leading-relaxed">
+                    Significa que los primeros 24 bits de la dirección IPv4 se utilizan
+                    para identificar la red. Su máscara equivalente es 255.255.255.0.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">6. ¿Qué es la dirección de red?</h3>
+                <p class="leading-relaxed">
+                    Es la dirección que identifica una red concreta. No se asigna normalmente
+                    a un dispositivo como dirección de host.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">7. ¿Qué es la dirección broadcast?</h3>
+                <p class="leading-relaxed">
+                    Es una dirección especial que permite enviar información a todos los
+                    dispositivos de una misma red IPv4.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">8. ¿Para qué sirve dividir una red en subredes?</h3>
+                <p class="leading-relaxed">
+                    Permite organizar mejor los dispositivos, separar grupos de equipos
+                    y administrar de forma más eficiente las direcciones IP.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">9. ¿Qué información ofrece la calculadora IPv4?</h3>
+                <p class="leading-relaxed">
+                    Permite consultar la máscara, el prefijo CIDR, la dirección de red,
+                    el broadcast, el rango de hosts y el número de direcciones disponibles.
+                </p>
+            </article>
+
+            <article class="bg-white border border-[#E5E6DE] rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-semibold text-[#294B3A] mb-2">10. ¿Qué diferencia hay entre IPv4 e IPv6?</h3>
+                <p class="leading-relaxed">
+                    IPv4 utiliza direcciones de 32 bits, mientras que IPv6 utiliza
+                    direcciones de 128 bits y permite disponer de un número mucho mayor
+                    de direcciones.
+                </p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-[#294B3A] text-white p-6 text-center mt-10">
+        <p>IP Explorer · Proyecto educativo de ASIR</p>
+    </footer>
+
+</body>
+</html>

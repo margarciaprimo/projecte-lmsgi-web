@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende a utilizar IP Explorer para consultar y calcular información de direcciones IPv4.">
+    <meta property="og:title" content="Guía de uso | IP Explorer">
+    <meta property="og:description" content="Instrucciones para utilizar las herramientas y consultar información IPv4 en IP Explorer.">
+    <meta property="og:type" content="website">
+    <title>Guía de uso | IP Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F7F5EF] text-slate-700 font-sans min-h-screen">
+
+    <header class="max-w-5xl mx-auto px-6 pt-10 pb-8">
+        <h1 class="text-4xl font-bold tracking-tight text-[#294B3A]">
+            IP Explorer
+        </h1>
+        <p class="mt-3 text-slate-600">
+            Guía de uso de la web
+        </p>
+    </header>
+
+    <nav class="bg-white border-b border-slate-200 p-4"
+         aria-label="Navegación principal">
+        <div class="max-w-5xl mx-auto flex flex-wrap gap-5">
+            <a href="../index.html" class="hover:text-[#315B40]">Inicio</a>
+            <a href="tipos-ip.html" class="hover:text-[#315B40]">Tipos de IP</a>
+            <a href="detalle-ip.html" class="hover:text-[#315B40]">Detalle de IP</a>
+            <a href="rangos-ip.html" class="hover:text-[#315B40]">Rangos IP</a>
+            <a href="mascaras.html" class="hover:text-[#315B40]">Máscaras y prefijos</a>
+            <a href="subredes.html" class="hover:text-[#315B40]">Subredes</a>
+            <a href="calculadora-ip.html" class="hover:text-[#315B40]">Calculadora IPv4</a>
+            <a href="guia.html" class="text-[#315B40] font-semibold"
+               aria-current="page">Guía de uso</a>
+            <a href="preguntas-frecuentes.html" class="hover:text-[#315B40]">Preguntas frecuentes</a>
+            <a href="acerca-de.html" class="hover:text-[#315B40]">Acerca del proyecto</a>
+            <a href="formulario.html" class="hover:text-[#315B40]">Formulario</a>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-2xl font-bold text-[#294B3A] mb-4">
+                Cómo utilizar IP Explorer
+            </h2>
+            <p class="leading-relaxed">
+                IP Explorer permite consultar información sobre el direccionamiento IPv4
+                mediante diferentes páginas informativas y una calculadora de direcciones.
+                En esta guía se explican los pasos básicos para utilizar la web.
+            </p>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-xl font-bold text-[#294B3A] mb-4">
+                1. Navegar por la web
+            </h2>
+            <p class="leading-relaxed">
+                Utiliza el menú de navegación situado en la parte superior para acceder
+                a las diferentes secciones. Cada página contiene información sobre
+                un aspecto concreto del direccionamiento IPv4.
+            </p>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-xl font-bold text-[#294B3A] mb-4">
+                2. Consultar información sobre IPv4
+            </h2>
+            <p class="leading-relaxed mb-4">
+                Puedes acceder a las páginas informativas para conocer los tipos de
+                direcciones, los rangos privados, las máscaras de red y las subredes.
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li><strong>Tipos de IP:</strong> diferencias entre direcciones públicas y privadas.</li>
+                <li><strong>Detalle de IP:</strong> ejemplo de una dirección IPv4.</li>
+                <li><strong>Rangos IP:</strong> principales rangos privados.</li>
+                <li><strong>Máscaras y prefijos:</strong> relación entre máscaras y CIDR.</li>
+                <li><strong>Subredes:</strong> ejemplos de división de redes.</li>
+            </ul>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-xl font-bold text-[#294B3A] mb-4">
+                3. Utilizar la calculadora IPv4
+            </h2>
+            <p class="leading-relaxed mb-4">
+                Para calcular la información de una dirección IPv4, sigue estos pasos:
+            </p>
+            <ol class="list-decimal pl-6 space-y-2">
+                <li>Accede a la sección «Calculadora IPv4» desde el menú.</li>
+                <li>Introduce una dirección IPv4 válida, por ejemplo, 192.168.1.10.</li>
+                <li>Selecciona el prefijo CIDR correspondiente, por ejemplo, /24.</li>
+                <li>Pulsa el botón «Calcular dirección».</li>
+                <li>Consulta los resultados que aparecen debajo del formulario.</li>
+            </ol>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-xl shadow-sm p-6 mb-8">
+            <h2 class="text-xl font-bold text-[#294B3A] mb-4">
+                4. Interpretar los resultados
+            </h2>
+            <p class="leading-relaxed mb-4">
+                La calculadora muestra diferentes datos que permiten comprender
+                la configuración de la red:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li><strong>Máscara de red:</strong> identifica la parte de red y de host.</li>
+                <li><strong>Dirección de red:</strong> identifica la red a la que pertenece la IP.</li>
+                <li><strong>Broadcast:</strong> dirección utilizada para enviar información a todos los hosts de la subred.</li>
+                <li><strong>Primer y último host:</strong> extremos del rango de direcciones utilizables.</li>
+                <li><strong>Direcciones totales:</strong> cantidad total de direcciones de la subred.</li>
+                <li><strong>Hosts utilizables:</strong> cantidad de direcciones que pueden asignarse a dispositivos según el prefijo.</li>
+            </ul>
+        </section>
+
+        <section class="bg-[#F7F5EF] border border-[#E5E6DE] rounded-xl p-6">
+            <h2 class="text-xl font-bold text-[#294B3A] mb-3">
+                Consejo
+            </h2>
+            <p class="leading-relaxed">
+                Para obtener resultados correctos, comprueba que la dirección IPv4
+                esté escrita correctamente y selecciona el prefijo CIDR adecuado.
+                Puedes utilizar los ejemplos de las páginas informativas para practicar.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#294B3A] text-white p-6 text-center mt-10">
+        <p>IP Explorer · Proyecto educativo de ASIR</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tabla de rangos privados IPv4, sus máscaras y sus usos habituales.">
+    <meta property="og:title" content="Rangos IPv4 | IP Explorer">
+    <meta property="og:description" content="Consulta los rangos privados IPv4, sus prefijos, máscaras y usos habituales.">
+    <meta property="og:type" content="website">
+    <title>Rangos IPv4 | IP Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F7F5EF] text-slate-700 font-sans min-h-screen">
+
+    <header class="max-w-5xl mx-auto px-6 pt-10 pb-8">
+        <h1 class="text-4xl font-bold tracking-tight text-[#294B3A]">
+            IP Explorer
+        </h1>
+        <p class="mt-3 text-slate-600">
+            Rangos privados IPv4
+        </p>
+    </header>
+
+    <nav class="bg-white border-b border-slate-200 p-4"
+         aria-label="Navegación principal">
+        <div class="max-w-5xl mx-auto flex flex-wrap gap-5">
+            <a href="../index.html" class="hover:text-[#315B40]">Inicio</a>
+            <a href="tipos-ip.html" class="hover:text-[#315B40]">Tipos de IP</a>
+            <a href="detalle-ip.html" class="hover:text-[#315B40]">Detalle de IP</a>
+            <a href="rangos-ip.html" class="text-[#315B40] font-semibold"
+               aria-current="page">Rangos IP</a>
+            <a href="mascaras.html" class="hover:text-[#315B40]">Máscaras y prefijos</a>
+            <a href="subredes.html" class="hover:text-[#315B40]">Subredes</a>
+            <a href="calculadora-ip.html" class="hover:text-[#315B40]">Calculadora IPv4</a>
+            <a href="guia.html" class="hover:text-[#315B40]">Guía de uso</a>
+            <a href="preguntas-frecuentes.html" class="hover:text-[#315B40]">Preguntas frecuentes</a>
+            <a href="acerca-de.html" class="hover:text-[#315B40]">Acerca del proyecto</a>
+            <a href="formulario.html" class="hover:text-[#315B40]">Formulario</a>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 md:p-8 shadow-sm mb-8">
+            <h2 class="text-2xl font-semibold text-[#294B3A] mb-3">
+                Rangos privados IPv4
+            </h2>
+            <p class="text-slate-600 leading-7">
+                Las direcciones privadas se utilizan en redes locales y no son enrutables
+                directamente a través de Internet público.
+            </p>
+        </section>
+
+        <section class="overflow-x-auto bg-white rounded-2xl border border-[#E5E6DE] shadow-sm mb-6">
+            <table class="w-full border-collapse text-left">
+                <caption class="text-left p-4 font-semibold text-[#294B3A]">
+                    Rangos privados IPv4 definidos para redes privadas
+                </caption>
+
+                <thead class="bg-[#294B3A] text-white">
+                    <tr>
+                        <th scope="col" class="p-3">Rango IPv4</th>
+                        <th scope="col" class="p-3">Prefijo</th>
+                        <th scope="col" class="p-3">Máscara</th>
+                        <th scope="col" class="p-3">Uso habitual</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr class="bg-[#F7F5EF]">
+                        <td class="border border-[#E5E6DE] p-3">10.0.0.0 – 10.255.255.255</td>
+                        <td class="border border-[#E5E6DE] p-3">/8</td>
+                        <td class="border border-[#E5E6DE] p-3">255.0.0.0</td>
+                        <td class="border border-[#E5E6DE] p-3">Redes privadas grandes</td>
+                    </tr>
+
+                    <tr>
+                        <td class="border border-[#E5E6DE] p-3">172.16.0.0 – 172.31.255.255</td>
+                        <td class="border border-[#E5E6DE] p-3">/12</td>
+                        <td class="border border-[#E5E6DE] p-3">255.240.0.0</td>
+                        <td class="border border-[#E5E6DE] p-3">Redes privadas medianas</td>
+                    </tr>
+
+                    <tr class="bg-[#F7F5EF]">
+                        <td class="border border-[#E5E6DE] p-3">192.168.0.0 – 192.168.255.255</td>
+                        <td class="border border-[#E5E6DE] p-3">/16</td>
+                        <td class="border border-[#E5E6DE] p-3">255.255.0.0</td>
+                        <td class="border border-[#E5E6DE] p-3">Redes domésticas y pequeñas oficinas</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="bg-white border border-[#E5E6DE] rounded-2xl p-6 shadow-sm">
+            <p class="text-slate-600 leading-7">
+                Estos rangos están reservados para uso privado según el estándar RFC 1918.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#294B3A] text-white p-6 text-center mt-10">
+        <p>IP Explorer · Proyecto educativo de ASIR</p>
+    </footer>
+
+</body>
+</html>
